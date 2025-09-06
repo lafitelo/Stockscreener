@@ -1,2 +1,2 @@
 # Stockscreener
-Select US stocks
+Select US stocks using these parameters 
